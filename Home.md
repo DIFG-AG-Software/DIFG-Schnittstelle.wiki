@@ -6,4 +6,4 @@ This resulted in the DIFG API.
 
 [Technology of the DIFG API](https://github.com/DIFG-AG-Software/DIFG-Schnittstelle/wiki/Technology-of-the-DIFG-API)
 
-[Message types](https://github.com/DIFG-AG-Software/DIFG-Schnittstelle/wiki/Message-types)
+[Common message types](https://github.com/DIFG-AG-Software/DIFG-Schnittstelle/wiki/Message-types)
