@@ -15,3 +15,31 @@ Header | Content
 ---|---
 Content-Type | application/json
 Authorization | Bearer API-KEY
+
+### Request body
+
+The request body encapsulates the message in JSON format. It is defined as follows:
+
+**Message**
+
+| | Type | Description | Required
+ ---|---|---|---
+id | string | Unique ID oft he message. Format: GUID or UUID | Yes
+sender | Sender | Identification data of the sender | Yes
+receiver | Receiver| Extended identification data of the receiver (Could by used for location routing e.g.). | No
+messageType | string | Type of the message. See messagetypes for further information. | Yes
+payload | object | Payload oft he message, according to the messageType. | Yes
+
+**Sender**
+
+||Type|Description|Required
+---|---|---|---
+|id|string|DIFG-API-ID of the sender|yes
+name|string|Name of the sender|yes
+
+**Receiver**
+
+||Type|Description|Required
+---|---|---|---
+clientId|string|Additional data to identify the receiver. Could be used e.g. for a client with several locations and routing of a message through the internet.|yes
+
