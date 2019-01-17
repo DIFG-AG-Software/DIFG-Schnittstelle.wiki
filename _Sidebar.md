@@ -11,3 +11,7 @@
     * [Create person](https://github.com/DIFG-AG-Software/DIFG-Schnittstelle/wiki/Message-types#createperson)
     * [Update person](https://github.com/DIFG-AG-Software/DIFG-Schnittstelle/wiki/Message-types#updateperson)
     * [Delete person](https://github.com/DIFG-AG-Software/DIFG-Schnittstelle/wiki/Message-types#deleteperson)
+
+# Partner related message types
+4. [Partner related message types](https://github.com/DIFG-AG-Software/DIFG-Schnittstelle/wiki/Partner-related-message-types)
+    * [SportMed AG](https://github.com/DIFG-AG-Software/DIFG-Schnittstelle/wiki/SportMed-AG)
