@@ -7,3 +7,5 @@ This resulted in the DIFG API.
 [Technology of the DIFG API](https://github.com/DIFG-AG-Software/DIFG-Schnittstelle/wiki/Technology-of-the-DIFG-API)
 
 [Common message types](https://github.com/DIFG-AG-Software/DIFG-Schnittstelle/wiki/Message-types)
+
+[Partner related message types](https://github.com/DIFG-AG-Software/DIFG-Schnittstelle/wiki/Partner-related-message-types)
