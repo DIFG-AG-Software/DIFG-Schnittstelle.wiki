@@ -14,4 +14,5 @@
 
 # Partner related message types
 4. [Partner related message types](https://github.com/DIFG-AG-Software/DIFG-Schnittstelle/wiki/Partner-related-message-types)
+    * [medo.check](https://github.com/DIFG-AG-Software/DIFG-Schnittstelle/wiki/medo.check)
     * [SportMed AG](https://github.com/DIFG-AG-Software/DIFG-Schnittstelle/wiki/SportMed-AG)
