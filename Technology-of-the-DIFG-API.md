@@ -43,3 +43,30 @@ name|string|Name of the sender|yes
 ---|---|---|---
 clientId|string|Additional data to identify the receiver. Could be used e.g. for a client with several locations and routing of a message through the internet.|yes
 
+**Example of a message**
+
+```
+{
+    "id" : "088eee45-0935-4e61-a91d-c1f0d6561120",
+    "sender": {
+        "id": "PARTNER_1",
+        "name": "Examplepartner_name"
+    },
+    "receiver": {
+        "clientId": "STUDIO_2"
+    },
+    "messageType": "createPerson",
+    "payload": {
+            "firstName": "Max",
+            "lastName": "Mustermann",
+            "id": "12b-1350",
+            "email": "max.mustermann@gmx.de",
+            "rfidList": ["12345678902345"],
+            "street": "Teststrasse 1",
+            "zipCode": "45678",
+            "city": "Neudorf",
+            "imageData: "/9j/4AAQSkZJRgABA ... "
+            // Pictures are base64 coded byte array‘s 
+    }
+}
+```
