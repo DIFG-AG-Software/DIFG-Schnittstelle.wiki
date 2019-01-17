@@ -8,3 +8,5 @@
 
 # Common message types
 3. [Common message types](https://github.com/DIFG-AG-Software/DIFG-Schnittstelle/wiki/Message-types) 
+    * [Create person](https://github.com/DIFG-AG-Software/DIFG-Schnittstelle/wiki/Message-types#createperson)
+    * [Update person](https://github.com/DIFG-AG-Software/DIFG-Schnittstelle/wiki/Message-types#updateperson)
