@@ -1,4 +1,4 @@
-# Message types
+# Common message types
 
 Messages always consist of the message type to identify the action that has to be taken and the payload which includes the needed information to take the action.
 
