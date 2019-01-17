@@ -10,6 +10,7 @@ A message has to be send using Http POST and the JSON format. It consists of the
 
 ### Request header
 The sender has to provide the following request header:
+
 Header | Content
 ---|---
 Content-Type | application/json
