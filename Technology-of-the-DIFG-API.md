@@ -70,3 +70,26 @@ clientId|string|Additional data to identify the receiver. Could be used e.g. for
     }
 }
 ```
+### Response
+
+The receiver of a message always has to send a response to the sender. This response consists of the received message itself, extended by the “receivedOn” field. 
+In the case of a successfully received and processed message, the sender will receive a statuscode 200 OK response. 
+In case of an error, the response body will include the “errorMessage” field, which contains information about the error.
+
+||Type|Description|Required
+---|---|---|---
+receivedOn|string|Incoming timestamp of the message (ISO 8601 format).|Yes
+errorMessage|string|Errorinformation |No
+
+According to the example message above and in case of a successfully processing, the response will look like:
+
+```
+{
+    "id": "088eee45-0935-4e61-a91d-c1f0d6561120",
+    ...
+    "payload": {
+        ...
+    },
+    "receivedOn": "2017-09-28T09:03:33.7486450Z"
+}
+```
