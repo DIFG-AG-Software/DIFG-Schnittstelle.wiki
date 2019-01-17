@@ -1,0 +1,1 @@
+Beneath the common message type, there are partner related message type to address the specific needs of a partner.
